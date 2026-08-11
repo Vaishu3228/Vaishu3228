@@ -35,13 +35,13 @@ Data Curator with 1.5+ years of experience in data validation, data quality mana
 
 **🚗 Ride Sharing Data Analysis Dashboard** > Power BI 
 
-*Analyzed 36,972 ride-sharing records using SQL, Power BI, Excel, Power Query, and DAX, building a three-page interactive dashboard to track ride completion rate, acceptance rate, cancellations, and other operational KPIs.
-*Cleaned the data by removing duplicates and handling missing values, then used DAX measures, KPI cards, drill-through reports, and dynamic slicers alongside EDA to surface driver performance trends and operational bottlenecks.
+ * Analyzed 36,972 ride-sharing records using SQL, Power BI, Excel, Power Query, and DAX, building a three-page interactive dashboard to track ride completion rate, acceptance rate, cancellations, and other operational KPIs.
+* Cleaned the data by removing duplicates and handling missing values, then used DAX measures, KPI cards, drill-through reports, and dynamic slicers alongside EDA to surface driver performance trends and operational bottlenecks.
 
 **🛍️ Retail Sales & Growth Analysis Dashboard**
 
-*Analyzed 50,000+ retail sales records to identify sales growth, profitability, customer trends, and regional performance, developing interactive Power BI dashboards covering Sales, Profit, Gross Profit, COGS, and category-wise KPIs.
-*Built a Star Schema data model with DAX measures and Power Query transformations, then designed interactive visualizations using charts, slicers, filters, and drill-through reports for dynamic business reporting.
+ * Analyzed 50,000+ retail sales records to identify sales growth, profitability, customer trends, and regional performance, developing interactive Power BI dashboards covering Sales, Profit, Gross Profit, COGS, and category-wise KPIs.
+ * Built a Star Schema data model with DAX measures and Power Query transformations, then designed interactive visualizations using charts, slicers, filters, and drill-through reports for dynamic business reporting.
 
 **📜 Certifications**
 - SQL — NXT Wave
