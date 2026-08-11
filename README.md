@@ -7,7 +7,7 @@ Data Curator with 1.5+ years of experience in data validation, data quality mana
 - 📍 Hyderabad, Telangana
 - 📫 vaishnavimallayolla3228@gmail.com
 - 📞 +91-8341181773
-- 🔗 LinkedIn
+- 🔗 [LinkedIn](https://www.linkedin.com/in/vaishnavi-mallayolla/)
 
 **🛠 Skills**
 
