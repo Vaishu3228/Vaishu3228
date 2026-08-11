@@ -2,11 +2,11 @@
 
 Data Curator with 1.5+ years of experience in data validation, data quality management, dashboard development, and business reporting. Experienced in analyzing structured datasets, developing KPI dashboards, performing EDA, and delivering actionable insights for business decision-making.
 
-**Contact**
-📍 Hyderabad, Telangana
-📫 vaishnavimallayolla3228@gmail.com
-📞 +91-8341181773
-🔗 LinkedIn
+**Contact** ---
+-📍 Hyderabad, Telangana
+- 📫 vaishnavimallayolla3228@gmail.com
+- 📞 +91-8341181773
+- 🔗 LinkedIn
 
 **🛠 Skills**
 
@@ -19,7 +19,7 @@ Data Curator with 1.5+ years of experience in data validation, data quality mana
 - **Visualization**: KPI Dashboards, Interactive Reports, Business Reporting
 - **Core Strengths**: Analytical Thinking, Logical Problem-Solving, Communication, Attention to Detail, Quick Learning
 
-**Experience**
+**💼Experience**
 
 **Data Curator – Data Quality & Validation (Part-time) Jukshio Technology Innovations, Hyderabad | Aug 2023 – Mar 2025**
 
@@ -29,8 +29,12 @@ Data Curator with 1.5+ years of experience in data validation, data quality mana
 * Performed QA checks using Excel and SQL before production data processing
 * Collaborated with business and technical teams to resolve data quality issues
 
-**Certifications**
+**📜 Certifications**
 - SQL — NXT Wave
 - Python Programming — NXT Wave
 - AI-Powered Data Analytics — Frontlines Edutech
 - Power BI — Novi Tech
+
+**🎓 Education**
+- **MBA, Business Analytics** — Nishitha Degree College, Nizamabad (2023–2025)
+- **B.Sc., Mathematics, Statistics, Computer Science** — University College for Women, Koti (2020–2023)
