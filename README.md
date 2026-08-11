@@ -10,18 +10,18 @@ Data Curator with 1.5+ years of experience in data validation, data quality mana
 
 **🛠 Skills**
 
-Programming: SQL (MySQL), Python (Pandas)
-Business Intelligence: Power BI Desktop, Power BI Service, Tableau
-Power BI: DAX, Power Query, Data Modeling, KPI Dashboards, Drill-through Reports
-Data Analytics: Data Cleaning, Data Validation, Data Transformation, ETL, Exploratory Data Analysis (EDA), Statistical Analysis
-Excel: Advanced Excel, Pivot Tables, Pivot Charts, Power Pivot, VLOOKUP, XLOOKUP, Conditional Formatting
-Data Modeling: Star Schema, Snowflake Schema
-Visualization: KPI Dashboards, Interactive Reports, Business Reporting
-Core Strengths: Analytical Thinking, Logical Problem-Solving, Communication, Attention to Detail, Quick Learning
+**Programming**: SQL (MySQL), Python (Pandas)
+**Business Intelligence**: Power BI Desktop, Power BI Service, Tableau
+**Power BI**: DAX, Power Query, Data Modeling, KPI Dashboards, Drill-through Reports
+**Data Analytics**: Data Cleaning, Data Validation, Data Transformation, ETL, Exploratory Data Analysis (EDA), Statistical Analysis
+**Excel**: Advanced Excel, Pivot Tables, Pivot Charts, Power Pivot, VLOOKUP, XLOOKUP, Conditional Formatting
+**Data Modeling**: Star Schema, Snowflake Schema
+**Visualization**: KPI Dashboards, Interactive Reports, Business Reporting
+**Core Strengths**: Analytical Thinking, Logical Problem-Solving, Communication, Attention to Detail, Quick Learning
 
-Experience
+**Experience**
 
-Data Curator – Data Quality & Validation (Part-time) Jukshio Technology Innovations, Hyderabad | Aug 2023 – Mar 2025
+**Data Curator – Data Quality & Validation (Part-time) Jukshio Technology Innovations, Hyderabad | Aug 2023 – Mar 2025**
 
 Cleaned, validated, and processed 15,000+ product images and transactional records
 Maintained over 90% data accuracy through profiling, cleansing, and transformation
@@ -29,7 +29,7 @@ Identified duplicate records, missing values, and inconsistent data to improve r
 Performed QA checks using Excel and SQL before production data processing
 Collaborated with business and technical teams to resolve data quality issues
 
-Certifications
+**Certifications**
 SQL — NXT Wave
 Python Programming — NXT Wave
 AI-Powered Data Analytics — Frontlines Edutech
