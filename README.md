@@ -1,14 +1,14 @@
-Hi, I'm Vaishnavi Mallayolla 👋
+**Hi, I'm Vaishnavi Mallayolla 👋**
 
 Data Curator with 1.5+ years of experience in data validation, data quality management, dashboard development, and business reporting. Experienced in analyzing structured datasets, developing KPI dashboards, performing EDA, and delivering actionable insights for business decision-making.
 
-Contact
+**Contact**
 📍 Hyderabad, Telangana
 📫 vaishnavimallayolla3228@gmail.com
 📞 +91-8341181773
 🔗 LinkedIn
 
-🛠 Skills
+**🛠 Skills**
 
 Programming: SQL (MySQL), Python (Pandas)
 Business Intelligence: Power BI Desktop, Power BI Service, Tableau
